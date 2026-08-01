@@ -49,7 +49,7 @@ const Footer = () => {
                     <div className="space-y-4 text-sm text-gray-400">
                         <p className="flex items-start gap-4">
                             <MapPin className="w-5 h-5 text-brand-green shrink-0 mt-0.5" />
-                            <span className="leading-relaxed">No 22, Vasanthappa Garden, HAL 2nd Stage, Doopanahalli, Indiranagar, Bangalore – 560008</span>
+                            <span className="leading-relaxed">No. 181/2, 3rd Floor, Srinivagilu Main Road, Near Aishwarya Aptm., Viveknagar Post, Bangalore – 560047</span>
                         </p>
                         <p className="flex items-center gap-4">
                             <Phone className="w-5 h-5 text-brand-green shrink-0" />

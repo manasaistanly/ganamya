@@ -54,7 +54,7 @@ const Contact = () => {
                                 <MapPin className="text-brand-green w-6 h-6" />
                             </div>
                             <div className="font-bold text-sm mb-2">Headquarters</div>
-                            <p className="text-brand-navy/60 text-sm">No 22, Vasanthappa Garden, HAL 2nd Stage, Doopanahalli, Indiranagar, Bangalore – 560008</p>
+                            <p className="text-brand-navy/60 text-sm">No. 181/2, 3rd Floor, Srinivagilu Main Road, Near Aishwarya Aptm., Viveknagar Post, Bangalore – 560047</p>
                         </div>
                         <div className="flex flex-col items-center text-center p-6 bg-brand-light rounded-2xl border border-brand-navy/10 shadow-sm">
                             <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm mb-4">
