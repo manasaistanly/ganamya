@@ -28,7 +28,7 @@ const Team = () => {
                     <div className="bg-white rounded-2xl shadow-lg border border-brand-navy/10 overflow-hidden flex flex-col group">
                         <div className="h-96 w-full overflow-hidden bg-brand-light flex items-center justify-center">
                             <img
-                                src="/ayyanna.jpg"
+                                src="/ayyanna.jpeg"
                                 className="w-full h-full object-contain group-hover:scale-105 transition duration-500"
                                 alt="Ayyanna Allura"
                             />
